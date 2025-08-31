@@ -1,0 +1,118 @@
+:root{
+    
+--cardBackground: hsl(225, 100%, 94%);
+--buttonColor: hwb(245 16% 12%);
+--cardlightWhite: hsl(225, 100%, 98%);
+--Gray: hsl(224, 23%, 55%);
+--darkBlue: hsl(223, 47%, 23%);
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url('images/pattern-background-desktop.svg');
+    background-repeat: no-repeat;
+    background-position: top;
+   font-family: 'Red Hat Display', sans-serif;
+   font-weight: 500;
+   font-size: 500;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: var(--cardBackground);
+}
+html,body{
+    height: 100%;
+}
+img{
+    width: 100%;
+}
+.card-banner img{
+    width: 100%;
+    display: block;
+    border-radius: 15px 15px 0 0;
+
+}
+.plan img{
+    width: 10%;
+    display: block;
+}
+.card{
+    width: 350px;
+    height: auto;
+   
+}
+.card-content{
+    background-color: var(--cardlightWhite);
+    text-align: center;
+    padding: 35px;
+     border-radius: 0  0 15px 15px;
+
+} 
+.card-content h1{
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--darkBlue);
+    margin-bottom: 20px;
+}
+.card-content p{
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--Gray);
+    margin-bottom: 20px;
+}
+.plan{
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 0 10px 3px rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+   
+   
+}
+.plan-text strong {
+    color: var(--darkBlue);
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.plan-text  a{
+    color: var(--buttonColor);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.plan-text p{
+    color: var(--Gray);
+    font-size: 17px;
+}
+.btn-primary{
+    width: 100%;
+    background-color: var(--buttonColor);
+    border: 0;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    color: var(--cardlightWhite);
+    font-weight: 900;
+    box-shadow: 0 5px 15px rgba(138, 120, 255, 0.3);
+
+}
+.btn-secondary{
+   border: none;
+    padding: 5px;
+    margin: 5px;
+    font-size: 12px;
+    color: var(--Gray);
+    font-weight: 700;
+}
+
+
